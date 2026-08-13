@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison — Premium Furniture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header" id="header">
+      <div class="container header-inner">
+        <a href="#home" class="logo">
+          <span class="logo-mark">M</span>
+          <span class="logo-text">Maison</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li class="has-dropdown">
+              <a href="#products" class="nav-link">
+                Products
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </a>
+              <ul class="dropdown">
+                <li><a href="#products">Living Room</a></li>
+                <li><a href="#products">Dining</a></li>
+                <li><a href="#products">Bedroom</a></li>
+                <li><a href="#promo">Sale</a></li>
+              </ul>
+            </li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#contact" class="nav-link">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M20 20l-3-3"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <a class="icon-btn" href="#contact" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle
+                cx="12"
+                cy="8"
+                r="3.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M5 19c1.2-3.2 3.8-5 7-5s5.8 1.8 7 5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+          <button class="icon-btn" type="button" aria-label="Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M6 7h15l-1.5 9h-12L5 4H2"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="9" cy="20" r="1.4" fill="currentColor" />
+              <circle cx="18" cy="20" r="1.4" fill="currentColor" />
+            </svg>
+            <span class="cart-count">2</span>
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=80"
+            alt="Dark luxury living room with a modern sofa"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="hero-eyebrow">Handcrafted interiors since 2014</p>
+          <h1 class="hero-title">
+            Design Your Dream Space<br />with Premium Furniture
+          </h1>
+          <p class="hero-text">
+            Curated sofas, tables, and lighting made to elevate every room —
+            timeless pieces, quietly luxurious.
+          </p>
+          <a href="#products" class="btn btn-outline"
+            >View Catalog <span aria-hidden="true">→</span></a
+          >
+        </div>
+
+        <form class="filter-bar" action="#products">
+          <label class="filter-field">
+            <span>Room Type</span>
+            <select name="room">
+              <option>Living Room</option>
+              <option>Dining</option>
+              <option>Bedroom</option>
+              <option>Office</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Product Type</span>
+            <select name="type">
+              <option>Sofas</option>
+              <option>Chairs</option>
+              <option>Tables</option>
+              <option>Lighting</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Select Style</span>
+            <select name="style">
+              <option>Modern</option>
+              <option>Minimal</option>
+              <option>Classic</option>
+              <option>Industrial</option>
+            </select>
+          </label>
+          <button class="btn btn-gold" type="submit">Search</button>
+        </form>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-label">High Quality</p>
+              <h2 class="section-title">Our Trending Products</h2>
+            </div>
+            <p class="section-intro">
+              Pieces our clients reach for again and again — refined
+              silhouettes, honest materials, and comfort that lasts.
+            </p>
+            <a href="#products" class="btn btn-dark"
+              >View All <span aria-hidden="true">→</span></a
+            >
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80"
+                  alt="Sleek wooden bar stools"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Sleek Bar Stools</h3>
+                <p>
+                  Warm oak seats on a slim metal frame — perfect for kitchen
+                  islands.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="price">$140</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80"
+                  alt="Velvet accent chair"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Velvet Accent Chair</h3>
+                <p>
+                  Soft moss velvet with a sculpted back — a quiet statement in
+                  any corner.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="price">$320</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+                  alt="Cloud lounge sofa"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Cloud Lounge Sofa</h3>
+                <p>
+                  Deep seats and linen upholstery for slow evenings and long
+                  conversations.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="4.5 stars">★★★★☆</span>
+                  <span class="price">$1,240</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&q=80"
+                  alt="Oak dining table"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Oak Dining Table</h3>
+                <p>
+                  Solid oak with a live edge — seats eight without ever feeling
+                  crowded.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="price">$890</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=800&q=80"
+                  alt="Marble side table"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Marble Side Table</h3>
+                <p>
+                  Carrara top on a brushed brass base — small, luminous,
+                  endlessly useful.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="price">$185</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=800&q=80"
+                  alt="Brass floor lamp"
+                />
+              </div>
+              <div class="product-body">
+                <h3>Arc Floor Lamp</h3>
+                <p>
+                  A generous brass arc that pours warm light over sofas and
+                  reading nooks.
+                </p>
+                <div class="product-meta">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="price">$260</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo" id="promo">
+        <div class="container promo-inner">
+          <div class="promo-visual reveal">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+              alt="Urban Comfort Sofa"
+            />
+          </div>
+          <div class="promo-copy reveal">
+            <p class="promo-off">25% OFF</p>
+            <h2>Urban Comfort Sofa</h2>
+            <p>
+              Limited seasonal drop. Subscribe and be first in line for
+              restocks, styling notes, and member-only prices.
+            </p>
+            <form class="subscribe" action="#contact">
+              <input
+                type="email"
+                name="email"
+                placeholder="Your email address"
+                required
+              />
+              <button class="btn btn-dark" type="submit">Subscribe</button>
+            </form>
+          </div>
+          <div class="promo-visual promo-visual--side reveal">
+            <img
+              src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
+              alt="Styled living room with sideboard"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="about-faq" id="about">
+        <div class="container about-faq-grid">
+          <div class="faq reveal">
+            <p class="section-label">Popular FAQs</p>
+            <h2 class="section-title">Find Answers from Our Support Team</h2>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>How do I place an order?</summary>
+                <p>
+                  Browse the catalog, add pieces to your cart, and checkout. We
+                  confirm every order by email within a few hours and share a
+                  delivery window.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>What is your return policy?</summary>
+                <p>
+                  Unused items can be returned within 14 days in original
+                  packaging. Custom upholstery is made to order and is final
+                  sale.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Do you deliver nationwide?</summary>
+                <p>
+                  Yes. We deliver across Somalia and arrange regional shipping.
+                  White-glove setup is available in Hargeisa and Mogadishu.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>How long does delivery take?</summary>
+                <p>
+                  In-stock pieces ship in 3–7 days. Made-to-order items
+                  typically arrive in 3–6 weeks. Tracking is sent as soon as we
+                  leave the workshop.
+                </p>
+              </details>
+            </div>
+          </div>
+
+          <div class="support-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80"
+              alt="Support specialist ready to help"
+            />
+            <div class="support-caption">
+              <p>Talk to a stylist</p>
+              <a href="tel:+252634806536">+252 63 480 6536</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <p class="section-label">Kind Words</p>
+              <h2 class="section-title">What Clients Say</h2>
+            </div>
+            <a href="#testimonials" class="btn btn-dark"
+              >All Testimonials <span aria-hidden="true">→</span></a
+            >
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <div class="testimonial-top">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+                  alt="Amina Hassan"
+                />
+                <div>
+                  <h3>Amina Hassan</h3>
+                  <p>Hargeisa · March 2026</p>
+                </div>
+              </div>
+              <span class="stars">★★★★★</span>
+              <p>
+                “The Cloud Sofa changed the whole room. Delivery was careful,
+                and the fabric feels as good as it looks.”
+              </p>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div class="testimonial-top">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+                  alt="Yusuf Ali"
+                />
+                <div>
+                  <h3>Yusuf Ali</h3>
+                  <p>Mogadishu · January 2026</p>
+                </div>
+              </div>
+              <span class="stars">★★★★★</span>
+              <p>
+                “Oak table arrived on time, beautifully packed. Maison answered
+                every question before I paid a shilling.”
+              </p>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div class="testimonial-top">
+                <img
+                  src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80"
+                  alt="Sara Mohamed"
+                />
+                <div>
+                  <h3>Sara Mohamed</h3>
+                  <p>Borama · November 2025</p>
+                </div>
+              </div>
+              <span class="stars">★★★★★</span>
+              <p>
+                “I styled a small apartment with three pieces and it suddenly
+                felt like a hotel suite. Quiet luxury, honestly.”
+              </p>
+            </article>
+          </div>
+
+          <div class="room-gallery">
+            <figure class="reveal">
+              <img
+                src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
+                alt="Styled living room with Maison sofa"
+              />
+            </figure>
+            <figure class="reveal">
+              <img
+                src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1200&q=80"
+                alt="Dining space with oak table"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="instagram" id="instagram">
+        <div class="container">
+          <p class="section-label">@maison.furniture</p>
+          <h2 class="section-title">Our Instagram</h2>
+          <div class="insta-grid">
+            <a
+              class="insta-item reveal"
+              href="https://www.tiktok.com/@mannka43"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 1"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+            <a
+              class="insta-item reveal"
+              href="https://github.com/xikam01"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 2"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+            <a
+              class="insta-item reveal"
+              href="https://www.tiktok.com/@mannka43"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 3"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+            <a
+              class="insta-item reveal"
+              href="https://github.com/xikam01"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 4"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+            <a
+              class="insta-item reveal"
+              href="https://www.tiktok.com/@mannka43"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 5"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+            <a
+              class="insta-item reveal"
+              href="https://github.com/xikam01"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=700&q=80"
+                alt="Interior photo 6"
+              />
+              <span class="insta-overlay" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="consult">
+      <div class="container consult-inner">
+        <div>
+          <p class="section-label">Private styling</p>
+          <h2>Expert Consultation</h2>
+          <p>
+            Tell us the room. We will send a shortlist that actually fits your
+            space and budget.
+          </p>
+        </div>
+        <a href="#contact" class="btn btn-outline"
+          >Get in Touch <span aria-hidden="true">→</span></a
+        >
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-mark">M</span>
+            <span class="logo-text">Maison</span>
+          </a>
+          <p>
+            Premium furniture for rooms that feel considered — crafted
+            materials, calm palettes, lasting comfort.
+          </p>
+          <a href="tel:+252634806536" class="btn btn-gold"
+            >Get in Touch <span aria-hidden="true">→</span></a
+          >
+        </div>
+
+        <div>
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#products">Trending</a></li>
+            <li><a href="#promo">Seasonal Sale</a></li>
+            <li><a href="#about">About Maison</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Help</h3>
+          <ul>
+            <li><a href="#about">FAQs</a></li>
+            <li><a href="#contact">Privacy Policy</a></li>
+            <li><a href="#contact">Terms of Service</a></li>
+            <li><a href="#contact">Shipping</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <a class="footer-phone" href="tel:+252634806536">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3c0 1-1 2-2 2C10 19.5 4.5 14 4.5 5.5c0-1 1-2 2-2z"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+            </svg>
+            +252 63 480 6536
+          </a>
+          <p class="footer-note">Call or WhatsApp — we reply the same day.</p>
+          <div class="socials">
+            <a
+              href="https://github.com/xikam01"
+              target="_blank"
+              rel="noopener"
+              class="social-link"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0112 6.84c.85.01 1.71.12 2.51.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.58 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.03 10.03 0 0022 12.26C22 6.58 17.52 2 12 2z"
+                />
+              </svg>
+              GitHub · xikam01
+            </a>
+            <a
+              href="https://www.tiktok.com/@mannka43"
+              target="_blank"
+              rel="noopener"
+              class="social-link"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M14.5 3c.4 2.6 1.9 4.3 4.5 4.6v2.5c-1.5 0-2.9-.5-4.1-1.3v6.7c0 3.4-2.6 6.1-6.2 6.1S2.5 18.9 2.5 15.5 5.1 9.4 8.7 9.4c.4 0 .8 0 1.2.1v2.7c-.4-.1-.8-.2-1.2-.2-2 0-3.6 1.7-3.6 3.6s1.6 3.6 3.6 3.6 3.6-1.7 3.6-3.6V3h2.2z"
+                />
+              </svg>
+              TikTok · mannka43
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 Maison Furniture. All rights reserved.</p>
+          <p>Designed with care · HTML &amp; CSS</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
